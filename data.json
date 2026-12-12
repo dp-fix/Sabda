@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "ticker": "INDF",
+        "name": "Indofood Sukses Makmur Tbk",
+        "price": 7550.0,
+        "pbv": 0.83,
+        "per": 6.21,
+        "dividend_yield": 382.0,
+        "payout_ratio": 23.9,
+        "category": "Deep Value & Re-rating",
+        "buy_zone": 7172.5,
+        "target_sell": 10914.34,
+        "capital_gain_potential": 44.6,
+        "stop_loss": 6417.5,
+        "accumulation_signal": true,
+        "div_history": [],
+        "exit_rule": "Jual bertahap saat harga mendekati Rp 10,914.34 (PBV 1.2x) atau jika fundamental rusak.",
+        "last_updated": "2026-12-12"
+    }
+]
